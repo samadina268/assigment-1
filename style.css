@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+a{
+   font-family: inherit;
+}
+
+h1, figcaption ,h3{
+    color: #101828;
+}
+
+.part-1 p, li, .note{
+    color: #667085;
+}
+
+a{
+   
+    border-radius: 2rem;
+    padding: 0.5rem 1rem;
+    color: white;
+    background-color: #31B34D;
+    text-decoration: none;
+    
+}
+
+footer{
+    background-image: url(images/6th-image.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    margin-top: 3rem;
+
+}
